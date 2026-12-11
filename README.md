@@ -6,6 +6,10 @@ ProfitPilot is a local-first Streamlit MVP that scores tariff-upgrade opportunit
 
 > Independent demonstration project. ProfitPilot is not affiliated with Beeline, and all customers, tariffs, conversion outcomes, and KPIs are fictional.
 
+## Dashboard Preview
+
+![ProfitPilot dashboard](docs/profitpilot-dashboard.png)
+
 ## Highlights
 
 - Recommends up to 10 tariff upgrade campaigns
