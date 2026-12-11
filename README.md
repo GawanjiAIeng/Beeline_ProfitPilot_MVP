@@ -10,6 +10,10 @@ ProfitPilot is a local-first Streamlit MVP that scores tariff-upgrade opportunit
 
 ![ProfitPilot dashboard](docs/profitpilot-dashboard.png)
 
+### All Screens Combined
+
+![ProfitPilot screenshot collage](docs/screenshots/profitpilot-screenshot-collage.png)
+
 ### Full-screen Gallery
 
 | Overview | Portfolio metrics |
