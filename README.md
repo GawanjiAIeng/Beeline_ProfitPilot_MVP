@@ -10,6 +10,32 @@ ProfitPilot is a local-first Streamlit MVP that scores tariff-upgrade opportunit
 
 ![ProfitPilot dashboard](docs/profitpilot-dashboard.png)
 
+### Full-screen Gallery
+
+| Overview | Portfolio metrics |
+|---|---|
+| ![App overview](docs/screenshots/00-overview.png) | ![Portfolio metrics](docs/screenshots/00-dashboard-metrics.png) |
+
+| Mission control | Mission control — portfolio charts |
+|---|---|
+| ![Mission control](docs/screenshots/01-mission-control.png) | ![Mission control charts](docs/screenshots/01-mission-control-continued.png) |
+
+| Campaign studio | Campaign studio — campaign details |
+|---|---|
+| ![Campaign studio](docs/screenshots/02-campaign-studio.png) | ![Campaign studio details](docs/screenshots/02-campaign-studio-continued.png) |
+
+| Subscriber explorer | Subscriber explorer — customer table |
+|---|---|
+| ![Subscriber explorer](docs/screenshots/03-subscriber-explorer.png) | ![Subscriber table](docs/screenshots/03-subscriber-explorer-continued.png) |
+
+| Model lab | Model lab — calibration |
+|---|---|
+| ![Model lab](docs/screenshots/04-model-lab.png) | ![Model calibration](docs/screenshots/04-model-lab-continued.png) |
+
+| How it works | How it works — limitations |
+|---|---|
+| ![Decision workflow](docs/screenshots/05-how-it-works.png) | ![Workflow limitations](docs/screenshots/05-how-it-works-continued.png) |
+
 ## Highlights
 
 - Recommends up to 10 tariff upgrade campaigns
